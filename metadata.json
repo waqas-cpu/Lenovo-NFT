@@ -1,0 +1,27 @@
+{
+  "name": "Lenovo V14 G3 Digital Passport",
+  "description": "Digital Passport for Lenovo V14 G3 Laptop",
+  "image": "ipfs://[PLACEHOLDER]",
+  "attributes": [
+    {
+      "trait_type": "Serial Number",
+      "value": "PF4EK51P"
+    },
+    {
+      "trait_type": "Model",
+      "value": "82TS (V14 G3 IAP)"
+    },
+    {
+      "trait_type": "Processor",
+      "value": "12th Gen Intel Core i5-1235U"
+    },
+    {
+      "trait_type": "RAM",
+      "value": "8.00 GB"
+    },
+    {
+      "trait_type": "OS",
+      "value": "Windows 11 Enterprise"
+    }
+  ]
+}
